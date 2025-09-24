@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "sass:watch": "sass --watch ./src/scss:./dist/css",
-    "sass:build": "sass ./src/scss:./dist/css",
+    "sass:build": "sass ./src/scss:./dist/css --style compressed",
     "postcss:watch": "postcss ./dist/css/*.css --dir ./dist/css --watch",
     "postcss:build": "postcss ./dist/css/custom.css --dir ./dist/css",
     "build": "bun run sass:build && bun run postcss:build"
@@ -16,12 +16,10 @@
     "bootstrap": "^5.3.8",
     "concurrently": "^9.2.1",
     "cssnano": "^7.1.1",
-    "onchange": "^7.1.0",
     "postcss": "^8.5.6",
     "postcss-cli": "^11.0.1",
     "postcss-prefix-selector": "^2.1.1",
-    "sass": "^1.93.1",
-    "ts-node": "^10.9.2"
+    "sass": "^1.93.1"
   },
   "peerDependencies": {
     "typescript": "^5"

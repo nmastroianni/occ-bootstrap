@@ -4,13 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="dist/css/custom.css" />
-
-    <!-- <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    /> -->
     <title>Document</title>
   </head>
   <body>
@@ -22,7 +15,7 @@
         corporis aut animi id blanditiis non est assumenda unde mollitia rem
         nostrum.
       </p>
-      <section class="container">
+      <section class="container my-4">
         <div class="accordion" id="accordionExample">
           <div class="accordion-item">
             <h2 class="accordion-header">
@@ -119,8 +112,56 @@
           </div>
         </div>
       </section>
-      <section class="container py-4">
-        <div id="carouselExample" class="carousel slide">
+      <section class="container">
+        <div class="alert alert-primary" role="alert">
+          A simple primary alert—check it out!
+        </div>
+        <div class="alert alert-secondary" role="alert">
+          A simple secondary alert—check it out!
+        </div>
+        <div class="alert alert-success" role="alert">
+          A simple success alert—check it out!
+        </div>
+        <div class="alert alert-danger" role="alert">
+          A simple danger alert—check it out!
+        </div>
+        <div class="alert alert-warning" role="alert">
+          A simple warning alert—check it out!
+        </div>
+        <div class="alert alert-info" role="alert">
+          A simple info alert—check it out!
+        </div>
+        <div class="alert alert-light" role="alert">
+          A simple light alert—check it out!
+        </div>
+        <div class="alert alert-dark" role="alert">
+          A simple dark alert—check it out!
+        </div>
+      </section>
+      <section class="container">
+        <div id="carouselExampleIndicators" class="carousel slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active focus-ring"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
               <img
@@ -145,24 +186,256 @@
             </div>
           </div>
           <button
-            class="carousel-control-prev"
+            class="carousel-control-prev focus-ring focus-ring-success"
             type="button"
-            data-bs-target="#carouselExample"
+            data-bs-target="#carouselExampleIndicators"
             data-bs-slide="prev"
           >
             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Previous</span>
           </button>
           <button
-            class="carousel-control-next"
+            class="carousel-control-next focus-ring focus-ring-success"
             type="button"
-            data-bs-target="#carouselExample"
+            data-bs-target="#carouselExampleIndicators"
             data-bs-slide="next"
           >
             <span class="carousel-control-next-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Next</span>
           </button>
         </div>
+      </section>
+      <section class="container">
+        <div class="row border rounded my-4">
+          <div class="col-4 py-4">
+            <nav
+              id="navbar-example3"
+              class="h-100 flex-column align-items-stretch pe-4 border-end"
+              style="top: 1rem"
+            >
+              <nav class="nav nav-pills flex-column">
+                <a class="nav-link" href="#item-1">Item 1</a>
+                <nav class="nav nav-pills flex-column">
+                  <a class="nav-link ms-3 my-1" href="#item-1-1">Item 1-1</a>
+                  <a class="nav-link ms-3 my-1" href="#item-1-2">Item 1-2</a>
+                </nav>
+                <a class="nav-link" href="#item-2">Item 2</a>
+                <a class="nav-link" href="#item-3">Item 3</a>
+                <nav class="nav nav-pills flex-column">
+                  <a class="nav-link ms-3 my-1" href="#item-3-1">Item 3-1</a>
+                  <a class="nav-link ms-3 my-1" href="#item-3-2">Item 3-2</a>
+                </nav>
+              </nav>
+            </nav>
+          </div>
+
+          <div class="col-8">
+            <div
+              data-bs-spy="scroll"
+              data-bs-target="#navbar-example3"
+              data-bs-smooth-scroll="true"
+              class="scrollspy-example-2 overflow-y-scroll fs-3"
+              style="height: 600px"
+              tabindex="0"
+            >
+              <div id="item-1">
+                <h4>Item 1</h4>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-1-1">
+                <h5>Item 1-1</h5>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-1-2">
+                <h5>Item 1-2</h5>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-2">
+                <h4>Item 2</h4>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-3">
+                <h4>Item 3</h4>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-3-1">
+                <h5>Item 3-1</h5>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+              <div id="item-3-2">
+                <h5>Item 3-2</h5>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
+                  ad exercitationem reprehenderit. Repellendus itaque voluptatem
+                  illum, hic ipsam recusandae laudantium assumenda at omnis
+                  labore beatae repellat. Itaque et ad nihil! Quae error, in
+                  nihil necessitatibus commodi nisi illum est nemo adipisci
+                  consequatur nam exercitationem, harum perferendis, omnis
+                  expedita placeat eum maxime. Repudiandae impedit excepturi,
+                  quibusdam a aliquam saepe aspernatur explicabo. Omnis
+                  veritatis quia, reprehenderit esse, illo id a illum quae
+                  eligendi itaque laborum laboriosam expedita nostrum quis iste
+                  commodi reiciendis dolorum quasi natus provident labore
+                  repudiandae eius dolorem. Ipsam, odio? Eligendi vero, culpa
+                  modi odit fuga mollitia ipsum, tenetur minima laboriosam
+                  quaerat recusandae? Distinctio fugiat amet mollitia debitis
+                  neque, autem voluptate quam similique voluptas dolorum laborum
+                  placeat, expedita suscipit molestiae! Eveniet incidunt veniam
+                  delectus, cumque, dolore quos blanditiis illo dolorem corporis
+                  minima, pariatur et iusto ut recusandae quas tempora
+                  asperiores. Mollitia autem quae eius harum, consectetur
+                  consequuntur esse perspiciatis quidem.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container fs-4">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat cumque
+          enim obcaecati! Officia eos facere minus vero dolor, reprehenderit
+          ullam. Nisi harum sequi commodi? Dolorum assumenda quisquam sequi
+          dignissimos quae?
+        </p>
+        <p>
+          Cum exercitationem quos quo aspernatur in ut beatae dolores
+          necessitatibus, asperiores delectus est ratione quas facilis aperiam
+          accusamus molestias repellendus ab voluptate officiis et debitis
+          nesciunt praesentium! Distinctio, autem hic.
+        </p>
+        <p>
+          Iste iusto exercitationem velit. Nemo, eveniet. Quod labore, delectus
+          numquam reiciendis doloribus repellendus expedita consequuntur ut
+          atque, dolorum quam dolores ipsam commodi iure fuga ad incidunt qui?
+          Possimus, fugiat magni.
+        </p>
       </section>
     </div>
     <script
