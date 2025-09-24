@@ -4,18 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="dist/css/custom.css" />
-    <title>Document</title>
+    <title>Custom Bootstrap for Canvas Proposal</title>
   </head>
   <body>
     <div class="occ">
-      <h1 class="text-primary">PAGE TITLE</h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis
-        ullam iusto consequatur illum ab deserunt, exercitationem perspiciatis a
-        corporis aut animi id blanditiis non est assumenda unde mollitia rem
-        nostrum.
+      <h1 class="h1 fw-bold text-center text-primary pt-4">
+        Proposal: OCC Custom Bootstrap for Canvas
+      </h1>
+      <p class="container-prose lead">
+        This page demonstrates what is possible to create in Canvas Pages when
+        using a custom prefixed Bootstrap build. This paragraph is using a
+        custom container class <code>.container-prose</code>. This sets the
+        maximum width of the container to 65 characters.
       </p>
-      <section class="container my-4">
+      <section class="container-sm my-4 py-4 border rounded">
+        <h2 class="text-center h2">Accordion</h2>
         <div class="accordion" id="accordionExample">
           <div class="accordion-item">
             <h2 class="accordion-header">
@@ -112,7 +115,8 @@
           </div>
         </div>
       </section>
-      <section class="container">
+      <section class="container border rounded my-4 py-4">
+        <h2 class="text-center h2">Alerts</h2>
         <div class="alert alert-primary" role="alert">
           A simple primary alert—check it out!
         </div>
@@ -139,6 +143,7 @@
         </div>
       </section>
       <section class="container">
+        <h2 class="text-center h2">Carousel</h2>
         <div id="carouselExampleIndicators" class="carousel slide">
           <div class="carousel-indicators">
             <button
@@ -162,7 +167,7 @@
               aria-label="Slide 3"
             ></button>
           </div>
-          <div class="carousel-inner">
+          <div class="carousel-inner rounded">
             <div class="carousel-item active">
               <img
                 src="https://placehold.co/600x400"
@@ -205,8 +210,289 @@
           </button>
         </div>
       </section>
-      <section class="container">
-        <div class="row border rounded my-4">
+      <section class="container border rounded my-4 py-4">
+        <h2 class="h2 text-center">List Group</h2>
+        <div class="d-flex justify-content-evenly align-items-center">
+          <ul class="list-group">
+            <li class="list-group-item">An item</li>
+            <li class="list-group-item">A second item</li>
+            <li class="list-group-item">A third item</li>
+            <li class="list-group-item">A fourth item</li>
+            <li class="list-group-item">And a fifth one</li>
+          </ul>
+          <ol class="list-group list-group-numbered">
+            <li class="list-group-item">A list item</li>
+            <li class="list-group-item">A list item</li>
+            <li class="list-group-item">A list item</li>
+          </ol>
+          <ul class="list-group">
+            <li class="list-group-item">
+              <input
+                class="form-check-input me-1"
+                type="checkbox"
+                value=""
+                id="firstCheckbox"
+              />
+              <label class="form-check-label mt-1" for="firstCheckbox"
+                >First checkbox</label
+              >
+            </li>
+            <li class="list-group-item">
+              <input
+                class="form-check-input me-1"
+                type="checkbox"
+                value=""
+                id="secondCheckbox"
+              />
+              <label class="form-check-label mt-1" for="secondCheckbox"
+                >Second checkbox</label
+              >
+            </li>
+            <li class="list-group-item">
+              <input
+                class="form-check-input me-1"
+                type="checkbox"
+                value=""
+                id="thirdCheckbox"
+              />
+              <label class="form-check-label mt-1" for="thirdCheckbox"
+                >Third checkbox</label
+              >
+            </li>
+          </ul>
+          <div class="list-group">
+            <a href="#" class="list-group-item list-group-item-action"
+              >A simple default list group item</a
+            >
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-primary"
+              >A simple primary list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary"
+              >A simple secondary list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-success"
+              >A simple success list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-danger"
+              >A simple danger list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-warning"
+              >A simple warning list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-info"
+              >A simple info list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-light"
+              >A simple light list group item</a
+            >
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-dark"
+              >A simple dark list group item</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="container border rounded my-4 py-4">
+        <h2 class="h2 text-center">Offcanvas</h2>
+        <a
+          class="btn btn-primary"
+          data-bs-toggle="offcanvas"
+          href="#offcanvasExample"
+          role="button"
+          aria-controls="offcanvasExample"
+        >
+          Link with href
+        </a>
+        <button
+          class="btn btn-success"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasExample"
+          aria-controls="offcanvasExample"
+        >
+          Button with data-bs-target
+        </button>
+
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasExample"
+          aria-labelledby="offcanvasExampleLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+              Offcanvas
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <div>
+              Some text as placeholder. In real life you can have the elements
+              you have chosen. Like, text, images, lists, etc.
+            </div>
+            <div class="dropdown mt-3">
+              <button
+                class="btn btn-secondary dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Dropdown button
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container my-4 py-4 border rounded">
+        <h2 class="h2 text-center mb-4">Tabs</h2>
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="home-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#home-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="home-tab-pane"
+              aria-selected="true"
+            >
+              Home
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="profile-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#profile-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="profile-tab-pane"
+              aria-selected="false"
+            >
+              Profile
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="contact-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#contact-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="contact-tab-pane"
+              aria-selected="false"
+            >
+              Contact
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="disabled-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#disabled-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="disabled-tab-pane"
+              aria-selected="false"
+              disabled
+            >
+              Disabled
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+          <div
+            class="tab-pane fade show active"
+            id="home-tab-pane"
+            role="tabpanel"
+            aria-labelledby="home-tab"
+            tabindex="0"
+          >
+            <p class="fs-5 container-prose">
+              Tab 1: Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium id, nobis adipisci esse exercitationem in, nisi rem
+              ipsam maxime dolorum ipsum dolorem vero omnis illum at autem,
+              quasi sunt? Officia.
+            </p>
+          </div>
+          <div
+            class="tab-pane fade py-4 bg-dark text-light"
+            id="profile-tab-pane"
+            role="tabpanel"
+            aria-labelledby="profile-tab"
+            tabindex="0"
+          >
+            <p class="fs-5">
+              Tab 2: Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium id, nobis adipisci esse exercitationem in, nisi rem
+              ipsam maxime dolorum ipsum dolorem vero omnis illum at autem,
+              quasi sunt? Officia.
+            </p>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="contact-tab-pane"
+            role="tabpanel"
+            aria-labelledby="contact-tab"
+            tabindex="0"
+          >
+            <p class="fs-5">
+              Tab 3:Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium id, nobis adipisci esse exercitationem in, nisi rem
+              ipsam maxime dolorum ipsum dolorem vero omnis illum at autem,
+              quasi sunt? Officia.
+            </p>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="disabled-tab-pane"
+            role="tabpanel"
+            aria-labelledby="disabled-tab"
+            tabindex="0"
+          >
+            <p class="fs-5">
+              Tab 4: Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium id, nobis adipisci esse exercitationem in, nisi rem
+              ipsam maxime dolorum ipsum dolorem vero omnis illum at autem,
+              quasi sunt? Officia.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="container my-4 py-4 border rounded">
+        <h2 class="h2 text-center mb-4">Scrollspy</h2>
+        <div class="row my-4">
           <div class="col-4 py-4">
             <nav
               id="navbar-example3"
@@ -234,13 +520,13 @@
               data-bs-spy="scroll"
               data-bs-target="#navbar-example3"
               data-bs-smooth-scroll="true"
-              class="scrollspy-example-2 overflow-y-scroll fs-3"
+              class="scrollspy-example-2 overflow-y-scroll py-4"
               style="height: 600px"
               tabindex="0"
             >
               <div id="item-1">
-                <h4>Item 1</h4>
-                <p>
+                <h4 class="h4 fw-bold">Item 1</h4>
+                <p class="lh-lg fs-5">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
                   ad exercitationem reprehenderit. Repellendus itaque voluptatem
                   illum, hic ipsam recusandae laudantium assumenda at omnis
@@ -264,8 +550,8 @@
                 </p>
               </div>
               <div id="item-1-1">
-                <h5>Item 1-1</h5>
-                <p>
+                <h5 class="h5 fw-bold">Item 1-1</h5>
+                <p class="lh-lg fs-5">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
                   ad exercitationem reprehenderit. Repellendus itaque voluptatem
                   illum, hic ipsam recusandae laudantium assumenda at omnis
@@ -289,8 +575,8 @@
                 </p>
               </div>
               <div id="item-1-2">
-                <h5>Item 1-2</h5>
-                <p>
+                <h5 class="h5 fw-bold">Item 1-2</h5>
+                <p class="fs-5 lh-lg">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
                   ad exercitationem reprehenderit. Repellendus itaque voluptatem
                   illum, hic ipsam recusandae laudantium assumenda at omnis
@@ -314,8 +600,8 @@
                 </p>
               </div>
               <div id="item-2">
-                <h4>Item 2</h4>
-                <p>
+                <h4 class="h4 fw-bold">Item 2</h4>
+                <p class="fs-5 lh-lg">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
                   ad exercitationem reprehenderit. Repellendus itaque voluptatem
                   illum, hic ipsam recusandae laudantium assumenda at omnis
@@ -417,25 +703,281 @@
           </div>
         </div>
       </section>
-      <section class="container fs-4">
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat cumque
-          enim obcaecati! Officia eos facere minus vero dolor, reprehenderit
-          ullam. Nisi harum sequi commodi? Dolorum assumenda quisquam sequi
-          dignissimos quae?
+      <section class="container my-4 border rounded py-4">
+        <h2 class="h2 text-center mb-4">Modal</h2>
+        <!-- Button trigger modal -->
+        <div class="d-flex justify-content-center">
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#exampleModal"
+          >
+            Launch demo modal
+          </button>
+          <!-- Modal -->
+          <div
+            class="modal fade"
+            id="exampleModal"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">
+                    Modal title
+                  </h1>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body">
+                  <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Eligendi impedit voluptatum, placeat esse dolorem assumenda
+                    modi tenetur veritatis quos quas nulla consequatur debitis
+                    blanditiis adipisci officia possimus libero tempora neque.
+                  </p>
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                  <button type="button" class="btn btn-primary">
+                    Save changes
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container border rounded my-4 py-4">
+        <h2 class="h2 text-center mb-4">Popovers</h2>
+        <div class="d-flex justify-content-evenly flex-wrap gap-2">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-container="body"
+            data-bs-toggle="popover"
+            data-bs-placement="top"
+            data-bs-content="Top popover"
+          >
+            Popover on top
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-container="body"
+            data-bs-toggle="popover"
+            data-bs-placement="right"
+            data-bs-content="Right popover"
+          >
+            Popover on right
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-container="body"
+            data-bs-toggle="popover"
+            data-bs-placement="bottom"
+            data-bs-content="Bottom popover"
+          >
+            Popover on bottom
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-container="body"
+            data-bs-toggle="popover"
+            data-bs-placement="left"
+            data-bs-content="Left popover"
+          >
+            Popover on left
+          </button>
+        </div>
+      </section>
+      <section class="container border rounded my-4 py-4">
+        <h2 class="h2 text-center mb-4">Tooltips</h2>
+        <div class="d-flex justify-content-evenly flex-wrap gap-2">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="top"
+            data-bs-title="Tooltip on top"
+          >
+            Tooltip on top
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="right"
+            data-bs-title="Tooltip on right"
+          >
+            Tooltip on right
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="bottom"
+            data-bs-title="Tooltip on bottom"
+          >
+            Tooltip on bottom
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="left"
+            data-bs-title="Tooltip on left"
+          >
+            Tooltip on left
+          </button>
+        </div>
+      </section>
+      <section class="container my-4 py-4 border rounded">
+        <h2 class="h2 text-center mb-4">Collapse</h2>
+        <p class="d-flex justify-content-evenly gap-1">
+          <a
+            class="btn btn-primary"
+            data-bs-toggle="collapse"
+            href="#multiCollapseExample1"
+            role="button"
+            aria-expanded="false"
+            aria-controls="multiCollapseExample1"
+            >Toggle first element</a
+          >
+          <button
+            class="btn btn-primary"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#multiCollapseExample2"
+            aria-expanded="false"
+            aria-controls="multiCollapseExample2"
+          >
+            Toggle second element
+          </button>
+          <button
+            class="btn btn-primary"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target=".multi-collapse"
+            aria-expanded="false"
+            aria-controls="multiCollapseExample1 multiCollapseExample2"
+          >
+            Toggle both elements
+          </button>
         </p>
-        <p>
-          Cum exercitationem quos quo aspernatur in ut beatae dolores
-          necessitatibus, asperiores delectus est ratione quas facilis aperiam
-          accusamus molestias repellendus ab voluptate officiis et debitis
-          nesciunt praesentium! Distinctio, autem hic.
-        </p>
-        <p>
-          Iste iusto exercitationem velit. Nemo, eveniet. Quod labore, delectus
-          numquam reiciendis doloribus repellendus expedita consequuntur ut
-          atque, dolorum quam dolores ipsam commodi iure fuga ad incidunt qui?
-          Possimus, fugiat magni.
-        </p>
+        <div class="row">
+          <div class="col">
+            <div class="collapse multi-collapse" id="multiCollapseExample1">
+              <div class="card card-body">
+                <p class="container-prose">
+                  Some placeholder content for the first collapse component of
+                  this multi-collapse example. This panel is hidden by default
+                  but revealed when the user activates the relevant trigger.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="collapse multi-collapse" id="multiCollapseExample2">
+              <div class="card card-body">
+                <p class="container-prose">
+                  Some placeholder content for the second collapse component of
+                  this multi-collapse example. This panel is hidden by default
+                  but revealed when the user activates the relevant trigger.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container-prose border rounded p-4">
+        <h2 class="h2 text-center mb-4">Badges</h2>
+        <h1>
+          Example heading
+          <span class="badge text-bg-primary text-light">Primary</span>
+        </h1>
+        <h2>
+          Example heading <span class="badge text-bg-secondary">Secondary</span>
+        </h2>
+        <h3>Example heading <span class="badge text-bg-info">Info</span></h3>
+        <h4>
+          Example heading <span class="badge text-bg-success">Success</span>
+        </h4>
+        <h5>
+          Example heading <span class="badge text-bg-warning">Warning</span>
+        </h5>
+        <h6>
+          Example heading
+          <span class="badge text-bg-dark text-light">Dark</span>
+        </h6>
+        <h5>
+          Example heading <span class="badge text-bg-danger">Danger</span>
+        </h5>
+      </section>
+      <section class="container border rounded my-4 py-4">
+        <div class="d-flex justify-content-evenly">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://placehold.co/286x120"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://placehold.co/286x120"
+              class="card-img-top"
+              alt=""
+            />
+            <div class="card-body">
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <div class="card-body d-flex flex-column justify-content-evenly">
+              <div>
+                <h5 class="card-title">Card title</h5>
+                <h6 class="card-subtitle mb-2 text-body-secondary">
+                  Card subtitle
+                </h6>
+              </div>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <div>
+                <a href="#" class="card-link">Card link</a>
+                <a href="#" class="card-link">Another link</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
     <script
@@ -443,5 +985,33 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
+    <script>
+      const popoverTriggerList = document.querySelectorAll(
+        '.occ [data-bs-toggle="popover"]'
+      )
+      if (popoverTriggerList.length > 0) {
+        const popoverList = [...popoverTriggerList].map(
+          (item) => new bootstrap.Popover(item, { container: '.occ' })
+        )
+      }
+      const tooltipTriggerList = document.querySelectorAll(
+        '.occ [data-bs-toggle="tooltip"]'
+      )
+      if (tooltipTriggerList.length > 0) {
+        const tooltipList = [...tooltipTriggerList].map(
+          (item) => new bootstrap.Tooltip(item, { container: '.occ' })
+        )
+      }
+      const collapseElementList = document.querySelectorAll('.occ .collapse')
+      if (collapseElementList.length > 0) {
+        const collapseList = [...collapseElementList].map(
+          (collapseEl) =>
+            new bootstrap.Collapse(collapseEl, {
+              toggle: false,
+              container: '.occ',
+            })
+        )
+      }
+    </script>
   </body>
 </html>
